@@ -124,3 +124,4 @@ No layers, no interfaces, no dependency injection - just clean, readable code th
 
 The codebase follows strict TypeScript typing with no `any` types, uses Zod for runtime validation, and implements all operations atomically to prevent race conditions. All database operations use transactions with appropriate locking (FOR UPDATE) to ensure data consistency.
 
+<img width="1224" height="652" alt="image" src="https://github.com/user-attachments/assets/762fd0eb-f612-4594-a95e-b6637adcb659" />
